@@ -1,3 +1,5 @@
+![OpenWebCam: your Android phone is the webcam. Windows 11 and Linux, over USB.](docs/banner.png)
+
 # OpenWebCam
 
 Turn an Android phone into a USB webcam for Windows 11 and Linux.
@@ -51,6 +53,12 @@ sudo sh linux/install.sh
 
 You can switch camera, resolution and orientation from the phone while it's
 streaming.
+
+<p align="center">
+  <img src="docs/screenshot-ready.png" width="32%" alt="Phone app before streaming, with USB tethering off">
+  <img src="docs/screenshot-streaming.png" width="32%" alt="Phone app streaming to a PC at 1080p">
+  <img src="docs/screenshot-dark.png" width="32%" alt="Phone app streaming, dark theme">
+</p>
 
 ## Commands
 

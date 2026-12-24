@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon (Android 13+): the lens is cut out and alternate cable stripes are dropped. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M45.60,66 V68 A28.40,28.40 0 0 0 74,96.40 H110" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M50.00,66 V68 A24.00,24.00 0 0 0 74,92.00 H110" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:pathData="M54.40,66 V68 A19.60,19.60 0 0 0 74,87.60 H110" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M42,25 H58 A7,7 0 0 1 65,32 V59 A7,7 0 0 1 58,66 H42 A7,7 0 0 1 35,59 V32 A7,7 0 0 1 42,25 Z M39.5,35 a5.5,5.5 0 1 0 11.0,0 a5.5,5.5 0 1 0 -11.0,0 Z M42.4,35 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0 Z" />
+</vector>

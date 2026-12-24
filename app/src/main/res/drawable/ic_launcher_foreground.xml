@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone whose USB cable is the colour bars the PC shows when nothing is streaming. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FFC91F"
+        android:strokeWidth="2.25"
+        android:pathData="M45.60,62 V68 A28.40,28.40 0 0 0 74,96.40 H110" />
+    <path
+        android:strokeColor="#35C9E8"
+        android:strokeWidth="2.25"
+        android:pathData="M47.80,62 V68 A26.20,26.20 0 0 0 74,94.20 H110" />
+    <path
+        android:strokeColor="#2FBF71"
+        android:strokeWidth="2.25"
+        android:pathData="M50.00,62 V68 A24.00,24.00 0 0 0 74,92.00 H110" />
+    <path
+        android:strokeColor="#E24BA8"
+        android:strokeWidth="2.25"
+        android:pathData="M52.20,62 V68 A21.80,21.80 0 0 0 74,89.80 H110" />
+    <path
+        android:strokeColor="#F4503B"
+        android:strokeWidth="2.25"
+        android:pathData="M54.40,62 V68 A19.60,19.60 0 0 0 74,87.60 H110" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,25 H58 A7,7 0 0 1 65,32 V59 A7,7 0 0 1 58,66 H42 A7,7 0 0 1 35,59 V32 A7,7 0 0 1 42,25 Z" />
+    <path
+        android:fillColor="#131A66"
+        android:pathData="M39.5,35 a5.5,5.5 0 1 0 11.0,0 a5.5,5.5 0 1 0 -11.0,0 Z" />
+    <path
+        android:fillColor="#35C9E8"
+        android:pathData="M42.4,35 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0 Z" />
+</vector>

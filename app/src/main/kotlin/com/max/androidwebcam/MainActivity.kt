@@ -187,7 +187,7 @@ private fun MainScreen(resumeCount: Int) {
         Column(Modifier.padding(start = 4.dp, top = 24.dp, bottom = 8.dp)) {
             Text("OpenWebCam", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.SemiBold)
             Text(
-                "Your phone as a webcam for Windows",
+                "Your phone as a webcam for Windows and Linux",
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
